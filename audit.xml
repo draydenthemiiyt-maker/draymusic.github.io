@@ -1235,4 +1235,9 @@
     <user>draydenyt</user>
     <action>Saved dashboard changes / updated song queue</action>
   </entry>
+  <entry>
+    <timestamp>2026-12-10 22:30:53</timestamp>
+    <user>Google: Damian Torres (d8a94d35)</user>
+    <action>Logged in via Google</action>
+  </entry>
 </audit>
