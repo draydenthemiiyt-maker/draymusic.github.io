@@ -1,1474 +1,1474 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <song>
+  <song id="001">
     <title>The Potters Bar Rail Crash (UK 2002)</title>
     <artist>DraydenYT</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/15673838_3731522_1796258740.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/The_Potters_Bar_Rail_Crash__UK_2002__1796258740.mp3</url>
+    <albumArt>songs/001/art.jpg</albumArt>
+    <url>songs/001/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="002">
     <title>Tenebre Rosso Sangue</title>
     <artist>Keygen Church</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Screenshot_2026-11-27_222141_1795793071.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Tenebre_Rosso_Sangue__ULTRAKILL_Original_Game_Soundtrack__-_Keygen_Church_1795793071.mp3</url>
+    <albumArt>songs/002/art.png</albumArt>
+    <url>songs/002/audio.mp3</url>
     <publisher>devotion150</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="003">
     <title>Drag me with you</title>
     <artist>Zooloo75</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/KG_1795791948.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/749481_1795791948.mp3</url>
+    <albumArt>songs/003/art.png</albumArt>
+    <url>songs/003/audio.mp3</url>
     <publisher>devotion150</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="004">
     <title>Tide</title>
     <artist>Home</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/thumb1_1795772417.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Home_-_Tides__SPOTISAVER__1795772417.mp3</url>
+    <albumArt>songs/004/art.jpg</albumArt>
+    <url>songs/004/audio.mp3</url>
     <publisher>devotion150</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="005">
     <title>The Selby Rail Crash (UK 2001)</title>
     <artist>DraydenYT</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Selby_rail_crash_aerial_side__cropped__1795725304.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/The_Selby_Rail_Crash__UK_2001__1795725304.mp3</url>
+    <albumArt>songs/005/art.jpg</albumArt>
+    <url>songs/005/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="006">
     <title>Pale Shelter</title>
     <artist>Tears For Fears</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/1900x1900-000000-80-0-0_1795723443.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Tears_For_Fears_-_Pale_Shelter_1795723443.mp3</url>
+    <albumArt>songs/006/art.jpg</albumArt>
+    <url>songs/006/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="007">
     <title>Roblox Ambience - PS5</title>
     <artist>Roblox Corporation</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Roblox_Logo_2025_1795717805.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Roblox_PS5_1795717805.mp3</url>
+    <albumArt>songs/007/art.png</albumArt>
+    <url>songs/007/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="008">
     <title>Dreams</title>
     <artist>Lost Sky</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/dreams_1795570361.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/dreams_1795570361.mp3</url>
+    <albumArt>songs/008/art.jpg</albumArt>
+    <url>songs/008/audio.mp3</url>
     <publisher>bingweather</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
-    <title>Чистый лист</title>
-    <artist>Нэнси</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Zrzut_ekranu_2026-11-19_o_21_08_46_1795118970.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Y2Mate_is_-__1795118970.mp3</url>
+  <song id="009">
+    <title>Ð§Ð¸ÑÑ‚Ñ‹Ð¹ Ð»Ð¸ÑÑ‚</title>
+    <artist>ÐÑÐ½ÑÐ¸</artist>
+    <albumArt>songs/009/art.png</albumArt>
+    <url>songs/009/audio.mp3</url>
     <publisher>windowslock</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="010">
     <title>Nanny Cafline's Groove (Remix)</title>
     <artist>Nanny Carfline &amp; DraydenYT</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/image_large_210e3021-6690-48ef-a0d1-48fe282c7f7b_1794784200.jpeg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Nanny_Cafline_s_Groove__Remix__1794784200.mp3</url>
+    <albumArt>songs/010/art.jpeg</albumArt>
+    <url>songs/010/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="011">
     <title>Nanny Cafline's Groove (Remix)</title>
     <artist>Nanny Carfline &amp; DraydenYT</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/image_large_e563deac-44c8-4047-9218-c5963099c92e_1794784242.jpeg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Nanny_Cafline_s_Groove__Remix_2__1794784242.mp3</url>
+    <albumArt>songs/011/art.jpeg</albumArt>
+    <url>songs/011/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="012">
     <title>Shap Rail Incident UK</title>
     <artist>DraydenYT</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/baf360f5-3ad0-41e4-a06e-33bf6a197308_5dccb07f_1794784291.jpeg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Shap_Rail_Incident_UK_1794784291.mp3</url>
+    <albumArt>songs/012/art.jpeg</albumArt>
+    <url>songs/012/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
-    <title>Exploring the UK until its ugly 🤮 - SouthCoastRailfan Soundtrack</title>
+  <song id="013">
+    <title>Exploring the UK until its ugly ðŸ¤® - SouthCoastRailfan Soundtrack</title>
     <artist>DraydenYT</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/image_large_69b2f173-dcf5-4680-b971-9ab82f8cbee2_1794783571.jpeg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Exploring_the_UK_until_its_ugly______-_SouthCoastRailfan_Soundtrack_1794783571.mp3</url>
+    <albumArt>songs/013/art.jpeg</albumArt>
+    <url>songs/013/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="014">
     <title>Dash 2017 (V1)</title>
     <artist>MDK</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/1000x1000_1794231933.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/MDK_-_Dash__Version_1_-_2017__1794231933.mp3</url>
+    <albumArt>songs/014/art.jpg</albumArt>
+    <url>songs/014/audio.mp3</url>
     <publisher>the.real.reop3n</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
-    <title>ЗЕЛЬЕ</title>
+  <song id="015">
+    <title>Ð—Ð•Ð›Ð¬Ð•</title>
     <artist>Wicsur</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/pic_1794131355.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Wicsur_-_____________hitmos_fm__1794131355.mp3</url>
+    <albumArt>songs/015/art.jpg</albumArt>
+    <url>songs/015/audio.mp3</url>
     <publisher>the.real.reop3n</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
-    <title>Королевство Иллюзий</title>
+  <song id="016">
+    <title>ÐšÐ¾Ñ€Ð¾Ð»ÐµÐ²ÑÑ‚Ð²Ð¾ Ð˜Ð»Ð»ÑŽÐ·Ð¸Ð¹</title>
     <artist>Wicsur</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/1000039092_1793808056.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Wicsur_______________-_______________________________________1793808056.mp3</url>
+    <albumArt>songs/016/art.jpg</albumArt>
+    <url>songs/016/audio.mp3</url>
     <publisher>the.real.reop3n</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="017">
     <title>Poop (Song)</title>
     <artist>DraydenYT</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/artworks-w05XcTIqYmFyDF25-42UMjQ-t500x500__1__1793730267.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Poop_Song_KLICKAUD_1793730267.mp3</url>
+    <albumArt>songs/017/art.png</albumArt>
+    <url>songs/017/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="018">
     <title>I'm not a Cow</title>
     <artist>DraydenYT</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/25907_1793728976.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/10_3s_Recording__Nov_3___5_44_PM__1793728976.mp3</url>
+    <albumArt>songs/018/art.png</albumArt>
+    <url>songs/018/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="019">
     <title>I'm a bastard</title>
     <artist>Crave</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Im_a_bastard_1791668221.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/I_m_a_Bastard_1791668221.mp3</url>
+    <albumArt>songs/019/art.png</albumArt>
+    <url>songs/019/audio.mp3</url>
     <publisher>theshieldttv</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="020">
     <title>Red Light</title>
     <artist>Crave</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Red_Light_1791668258.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Red_Light_1791668258.mp3</url>
+    <albumArt>songs/020/art.png</albumArt>
+    <url>songs/020/audio.mp3</url>
     <publisher>theshieldttv</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="021">
     <title>Shadows Of The Night (Remastered)</title>
     <artist>Pat Benatar</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/23276_1791875810.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Shadows_Of_The_Night__Remastered__-_Pat_Benatar_1791875810.mp3</url>
+    <albumArt>songs/021/art.png</albumArt>
+    <url>songs/021/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="022">
     <title>Ghostbusters</title>
     <artist>Ray Parker Jr.</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/613cbaED5cL__UF894_1000_QL80__1791666298.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Ray_Parker_Jr__-_Ghostbusters__Lyrics__-_Rap_Samurai_1791666298.mp3</url>
+    <albumArt>songs/022/art.jpg</albumArt>
+    <url>songs/022/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="023">
     <title>Never Gonna Give You Up</title>
     <artist>Rick Astley</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/RickAstleyNeverGonnaGiveYouUp7InchSingleCover_1791666517.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Rick_Astley_-_Never_Gonna_Give_You_Up__Official_Video___4K_Remaster__-_Rick_Astley_1791666517.mp3</url>
+    <albumArt>songs/023/art.jpg</albumArt>
+    <url>songs/023/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="024">
     <title>The Spectre</title>
     <artist>Alan Walker</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/ab67616d0000b273894b01f74528f9e29c27b785_1791665733.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Alan_Walker_-_The_Spectre_-_Alan_Walker_1791665733.mp3</url>
+    <albumArt>songs/024/art.jpg</albumArt>
+    <url>songs/024/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="025">
     <title>Right Round</title>
     <artist>Flo Rida</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/R5BEbmnKrPQmHWc0n2MI3h7ftWWMLY2DV-91VKmq3MhS6bRygiR2NBfuBQOJsNdMyE-E4PskjH5P2BW5Zw_w544-h544-s-l90-rj_1791665561.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Right_Round_-_Flo_Rida_1791665561.mp3</url>
+    <albumArt>songs/025/art.jpg</albumArt>
+    <url>songs/025/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="026">
     <title>Hey Mama (feat. Nicki Minaj, Bebe Rexha &amp; Afrojack)</title>
     <artist>David Guetta</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/OGNJn7EzS3LQVtasZoekeVr79-w35G47_OUVMhxrEtZlviOX212GxJ3bR-qcwf23YWyCejqgjt3kleXcfg_w544-h544-l90-rj_1791665402.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Hey_Mama__feat__Nicki_Minaj__Bebe_Rexha___Afrojack__-_David_Guetta_1791665402.mp3</url>
+    <albumArt>songs/026/art.jpg</albumArt>
+    <url>songs/026/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="027">
     <title>MONTAGEM ELDER (SUPER SLOWED)</title>
     <artist>Dj Samir</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/BX0Ja_ARbJfdFSktL3bbL9p0JMR5CbhHNWK-sdZF4v-yQK9jTy6M_eYFrNFrH0-6anscdSf0-mdsP7df_w544-h544-l90-rj_1791665288.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/MONTAGEM_ELDER__SUPER_SLOWED__-_Dj_Samir_1791665288.mp3</url>
+    <albumArt>songs/027/art.jpg</albumArt>
+    <url>songs/027/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="028">
     <title>LUAR 2</title>
     <artist>Lancelot</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/D71iS-DpOd2QAAfcURIUg1_xDMtTvEl3So3VBPOgniSoYZJlEPcZBtS0GXkFUh1HWEdq1zt-n1EvPQ_w544-h544-l90-rj_1791665166.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/LUAR_2_-_Lancelot_1791665166.mp3</url>
+    <albumArt>songs/028/art.jpg</albumArt>
+    <url>songs/028/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="029">
     <title>Electroman Adventures</title>
     <artist>Waterflame</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/sddefault_1791664853.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Electroman_Adventures_-_Waterflame_1791664853.mp3</url>
+    <albumArt>songs/029/art.jpg</albumArt>
+    <url>songs/029/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="030">
     <title>Resonance</title>
     <artist>Home</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/thumb1_1791552197.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Home_-_Resonance__SPOTISAVER__1791552197.mp3</url>
+    <albumArt>songs/030/art.jpg</albumArt>
+    <url>songs/030/audio.mp3</url>
     <publisher>krezem</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="031">
     <title>Radioactive</title>
     <artist>Waterflame</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Annotation__5__1791552482.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/106783_radioactive_1791552482.mp3</url>
+    <albumArt>songs/031/art.png</albumArt>
+    <url>songs/031/audio.mp3</url>
     <publisher>krezem</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="032">
     <title>No Brainer But Its Team Sonic [COVER]</title>
     <artist>SpicysFNF</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/sddefault_1791664645.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/No_Brainer_But_Its_Team_Sonic__COVER__-_SpicysFNF_1791664645.mp3</url>
+    <albumArt>songs/032/art.jpg</albumArt>
+    <url>songs/032/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="033">
     <title>Love Like Ours (Bruises)</title>
     <artist>Crave</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/16fb0c5e-d3c5-4f03-a229-e5b86367cba9_1791497494.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Love_Like_Ours__Bruises__1791497494.mp3</url>
+    <albumArt>songs/033/art.jpg</albumArt>
+    <url>songs/033/audio.mp3</url>
     <publisher>theshieldttv</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="034">
     <title>Love Me Hollow</title>
     <artist>Crave</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Untitled_1791328994.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Love_Me_Hollow__1__1791328994.mp3</url>
+    <albumArt>songs/034/art.png</albumArt>
+    <url>songs/034/audio.mp3</url>
     <publisher>theshieldttv</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="035">
     <title>Not Alone</title>
     <artist>TheShieldTTV</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/cc656241-c96c-4a4d-a387-4c121c7c2b79_1791327963.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Not_Alone_1791327963.mp3</url>
+    <albumArt>songs/035/art.jpg</albumArt>
+    <url>songs/035/audio.mp3</url>
     <publisher>theshieldttv</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="036">
     <title>I Rise</title>
     <artist>TheShieldTTV</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/I_Rise__1__1791325336.jpeg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/I_Rise_1791325336.mp3</url>
+    <albumArt>songs/036/art.jpeg</albumArt>
+    <url>songs/036/audio.mp3</url>
     <publisher>theshieldttv</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="037">
     <title>Carry Me Slow</title>
     <artist>TheShieldTTV</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/BCO_8e4c988b-5250-42b2-bd90-7afe4bcb7119_1791325015.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Carry_Me_Slow_1791325015.mp3</url>
+    <albumArt>songs/037/art.png</albumArt>
+    <url>songs/037/audio.mp3</url>
     <publisher>theshieldttv</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="038">
     <title>Main Theme</title>
     <artist>The Newark &amp; Grantham Railway</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/noFilter_1791318601.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/The_Newark___Grantham_Railway_-_Main_Theme_1791318527.mp3</url>
+    <albumArt>songs/038/art.png</albumArt>
+    <url>songs/038/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="039">
     <title>In the End</title>
     <artist>Linkin Park</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/ab67616d0000b273e2f039481babe23658fc719a_1789516408.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Linkin_Park_-_In_the_End__SPOTISAVER__1789516408.mp3</url>
+    <albumArt>songs/039/art.jpg</albumArt>
+    <url>songs/039/audio.mp3</url>
     <publisher>elgamerleonardoyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="040">
     <title>Smelly Chicken Gravy (Remastered)</title>
     <artist>Nanny Carfline &amp; DraydenYT</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/image_large_cee40170-ba09-451d-ae59-03ae49800ac7_1788302023.jpeg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Smelly_Chicken_Gravy__Remastered__1788302023.mp3</url>
+    <albumArt>songs/040/art.jpeg</albumArt>
+    <url>songs/040/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="041">
     <title>Azuma on the East Coast Line</title>
     <artist>DraydenYT</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/lner-charter-azuma-image-jpg_1787698650.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Azuma_on_the_East_Coast_Line_1787698650.mp3</url>
+    <albumArt>songs/041/art.jpg</albumArt>
+    <url>songs/041/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="042">
     <title>The Leaking Flame</title>
     <artist>DraydenYT</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/image_9b4e4bd6-207b-4380-8e4b-6506540fadda_1787698439.jpeg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/The_Leaking_Flame_1787698439.mp3</url>
+    <albumArt>songs/042/art.jpeg</albumArt>
+    <url>songs/042/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="043">
     <title>Van of Fumes</title>
     <artist>DraydenYT</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/image_ca559867-2306-451e-8688-5039fe647768_1787698486.jpeg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Van_of_Fumes_1787698486.mp3</url>
+    <albumArt>songs/043/art.jpeg</albumArt>
+    <url>songs/043/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="044">
     <title>Nanny Cafline's Groove</title>
     <artist>Nanny Carfline &amp; DraydenYT</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/image_91f924fc-ceee-4c34-96f7-be998b04026d_1787698315.jpeg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Nanny_Cafline_s_Groove_1787698315.mp3</url>
+    <albumArt>songs/044/art.jpeg</albumArt>
+    <url>songs/044/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="045">
     <title>Aftermath</title>
     <artist>Trains Ai &amp; DraydenYT</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/channels4_profile_1787697767.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/_________________________________________________________________________________1787697767.mp3</url>
+    <albumArt>songs/045/art.jpg</albumArt>
+    <url>songs/045/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="046">
     <title>Welcome to your life</title>
     <artist>Suno Crap</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/MV5BMjI4OTIwNDAxMF5BMl5BanBnXkFtZTgwOTkzOTAyODE___V1__1787697911.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Welcome_to_your_life__1__1787697911.mp3</url>
+    <albumArt>songs/046/art.jpg</albumArt>
+    <url>songs/046/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="047">
     <title>Welcome to your life</title>
     <artist>Suno Crap</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/JbHhI1yH_400x400_1787697964.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Welcome_to_your_life_1787697964.mp3</url>
+    <albumArt>songs/047/art.jpg</albumArt>
+    <url>songs/047/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="048">
     <title>Sideway</title>
     <artist>Lucy</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/image_5136f06f-bdb1-44e0-93af-f9bf5a0e3239_1787698065.jpeg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/oh_way_I_know_how_much_I_love_you_I_know_1787698065.mp3</url>
+    <albumArt>songs/048/art.jpeg</albumArt>
+    <url>songs/048/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="049">
     <title>Smelly Chicken Gravy</title>
     <artist>Nanny Carfline &amp; DraydenYT</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/image_b2023035-648e-4ab2-853e-81227beac4e8_1787698183.jpeg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Once_upon_a_time_in_the_quaint_boom_of_g_1787698183.mp3</url>
+    <albumArt>songs/049/art.jpeg</albumArt>
+    <url>songs/049/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="050">
     <title>Trains Ai - Theme Song</title>
     <artist>Trains Ai &amp; DraydenYT</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/channels4_profile_1787697517.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/TrainsAi_Theme_Song_1787697517.mp3</url>
+    <albumArt>songs/050/art.jpg</albumArt>
+    <url>songs/050/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="051">
     <title>Oreo - The 8Store</title>
-    <artist>DraydenYT &amp; msn møney</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/81KL4FETjML__AC_UF350_350_QL80__1787697118.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Oreo_-_The_8Store_1787697118.mp3</url>
+    <artist>DraydenYT &amp; msn mÃ¸ney</artist>
+    <albumArt>songs/051/art.jpg</albumArt>
+    <url>songs/051/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
-    <title>Midnite “Built different”</title>
+  <song id="052">
+    <title>Midnite â€œBuilt differentâ€</title>
     <artist>72andSunny &amp; Amsterdam</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/0x0_1787697056.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Y2Mate_is_-_Midnite_Built_different_by_72andSunny_Amsterdam_1787697056.mp3</url>
+    <albumArt>songs/052/art.png</albumArt>
+    <url>songs/052/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="053">
     <title>Yorkshire Railfan - THE MUSICAL (Video Mix)</title>
     <artist>DraydenYT &amp; Yorkshire Railfan</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/LNER-Digital_1787696619.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Yorky_at_Grantham__1__1787696619.mp3</url>
+    <albumArt>songs/053/art.png</albumArt>
+    <url>songs/053/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="054">
     <title>Yorkshire Railfan - THE MUSICAL (Radio Edit)</title>
     <artist>DraydenYT &amp; Yorkshire Railfan</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/LNER-Digital_1787696478.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Yorky_at_Grantham_1787696478.mp3</url>
+    <albumArt>songs/054/art.png</albumArt>
+    <url>songs/054/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="055">
     <title>Theme - LEGO City Undercover</title>
     <artist>Simon Withenshaw and Suddi Raval</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/legocityundercover_1786053585.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Theme_-_LEGO_City_Undercover__Soundtrack__1786053585.mp3</url>
+    <albumArt>songs/055/art.png</albumArt>
+    <url>songs/055/audio.mp3</url>
     <publisher>msnsports</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="056">
     <title>Getaway - LEGO City Undercover</title>
     <artist>Simon Withenshaw and Suddi Raval</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/legocityundercover_1786053012.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Getaway_-_LEGO_City_Undercover__Soundtrack__1786053012.mp3</url>
+    <albumArt>songs/056/art.png</albumArt>
+    <url>songs/056/audio.mp3</url>
     <publisher>msnsports</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="057">
     <title>Stunshine - Cave Wave</title>
     <artist>Gorilla Tag Original Soundtrack</artist>
-    <albumArt>https://draydenthemiiyt-maker.github.io/draymusic.github.io/Screenshot_20260304_155151_Chrome.jpg</albumArt>
-    <url>https://draydenthemiiyt-maker.github.io/draymusic.github.io/04.%20Stunshine%20-%20Cave%20Wave%20(Gorilla%20Tag%20Original%20Soundtrack).mp3</url>
+    <albumArt>songs/057/art.jpg</albumArt>
+    <url>songs/057/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="058">
     <title>Windows</title>
     <artist>????</artist>
-    <albumArt></albumArt>
-    <url>https://draydenthemiiyt-maker.github.io/draymusic.github.io/windows.mp3</url>
+    <albumArt>songs/058/art.png</albumArt>
+    <url>songs/058/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="059">
     <title>MayDay</title>
     <artist>feat. Laura Brehm</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/artworks-zDBGMS5uVIs8nblz-U3DFxA-t1080x1080_1785886960.jpg</albumArt>
-    <url>https://draydenthemiiyt-maker.github.io/draymusic.github.io/803971_TheFatRat---MAYDAY-feat-La.mp3</url>
+    <albumArt>songs/059/art.jpg</albumArt>
+    <url>songs/059/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="060">
     <title>Windows 95</title>
     <artist>Bloom</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/windows-95-28-years-old-already-what-are-your-memories-of-v0-vouz6aa8fxkb1_1785886961.jpg</albumArt>
-    <url>https://draydenthemiiyt-maker.github.io/draymusic.github.io/pb_theme_midi.mp3</url>
+    <albumArt>songs/060/art.jpg</albumArt>
+    <url>songs/060/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="061">
     <title>Windows 95 (HQ)</title>
     <artist>Bloom</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/windows-95-28-years-old-already-what-are-your-memories-of-v0-vouz6aa8fxkb1_1785886962.jpg</albumArt>
-    <url>https://draydenthemiiyt-maker.github.io/draymusic.github.io/pb_theme_midi_low.mp3</url>
+    <albumArt>songs/061/art.jpg</albumArt>
+    <url>songs/061/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="062">
     <title>Infinite Amethyst</title>
     <artist>Minecraft Bedrock Soundtrack</artist>
-    <albumArt>https://i.pinimg.com/originals/2b/9f/b9/2b9fb9043dc5fa89a89ccc23b88427b2.png</albumArt>
-    <url>https://draydenthemiiyt-maker.github.io/draymusic.github.io/infinite_amethyst.ogg</url>
+    <albumArt>songs/062/art.png</albumArt>
+    <url>songs/062/audio.ogg</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="063">
     <title>All I Ever Wanted</title>
     <artist>Basshunter</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Basshunter_____All_I_Ever_Wanted_1785886963.jpg</albumArt>
-    <url>https://draydenthemiiyt-maker.github.io/draymusic.github.io/Basshunter_-_All_I_Ever_Wanted_54722431.mp3</url>
+    <albumArt>songs/063/art.jpg</albumArt>
+    <url>songs/063/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="064">
     <title>Dark Tide</title>
     <artist>Sonic Hz</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/a3857176869_5_1775936659.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Dark_Tide_1775936659.mp3</url>
+    <albumArt>songs/064/art.jpg</albumArt>
+    <url>songs/064/audio.mp3</url>
     <publisher>Unknown</publisher>
-    <copyrighted>true</copyrighted>
+    <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="065">
     <title>Dash</title>
     <artist>MDK</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/geometry-dash-icon-png-3_1775936792.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/mdk-dash_1775936792.mp3</url>
+    <albumArt>songs/065/art.png</albumArt>
+    <url>songs/065/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="066">
     <title>lonely Technologies</title>
     <artist>Alex</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/glados_1775937524.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/lonely_Technologies_1775937524.mp3</url>
+    <albumArt>songs/066/art.png</albumArt>
+    <url>songs/066/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="067">
     <title>ProgressBar 95 Theme Mp3 Remix</title>
     <artist>Progressbar</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Progressbar95_game_Icon_1775938266.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/122__Pb_Theme_Mp3remix_1775938266.mp3</url>
+    <albumArt>songs/067/art.png</albumArt>
+    <url>songs/067/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="068">
     <title>The Chase Remaster</title>
     <artist>DraydenYT</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/intro-1673381651_1775938340.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/the_chase_remaster_draydenyt_1775938340.mp3</url>
+    <albumArt>songs/068/art.jpg</albumArt>
+    <url>songs/068/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="069">
     <title>Take on me</title>
     <artist>A-ha</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/take_on_me_1775938410.jpeg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Take_on_Me_spotdown_org_1775938410.mp3</url>
+    <albumArt>songs/069/art.jpeg</albumArt>
+    <url>songs/069/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="070">
     <title>Windows XP ERROR Remix</title>
     <artist>XperinceYT</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Screenshot_2026-04-11_220947_1775938301.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/WINDOWS_XP_ERROR_REMIX_8D_1775938301.mp3</url>
+    <albumArt>songs/070/art.png</albumArt>
+    <url>songs/070/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="071">
     <title>Everybody Wants to Rule the World</title>
     <artist>Tears For Fears</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Tears_For_Fears_-_Shout_1795564902.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Tears_For_Fears_-_Everybody_Wants_to_Rule_the_World_1775938726.mp3</url>
+    <albumArt>songs/071/art.jpg</albumArt>
+    <url>songs/071/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="072">
     <title>Salewinexe Remix</title>
     <artist>Alex</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Screenshot_2026-04-11_221651_1775938701.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/salewinremixbyALEX_1775938701.mp3</url>
+    <albumArt>songs/072/art.png</albumArt>
+    <url>songs/072/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="073">
     <title>Brother Louie</title>
     <artist>Modern talking</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/brother_1775938851.jpeg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Brother_Louie_spotdown_org_1775938851.mp3</url>
+    <albumArt>songs/073/art.jpeg</albumArt>
+    <url>songs/073/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="074">
     <title>The Return</title>
     <artist>PYLOT</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/a3204377066_5_1775939070.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/PYLOT_-_The_Return_1775939070.mp3</url>
+    <albumArt>songs/074/art.jpg</albumArt>
+    <url>songs/074/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="075">
     <title>Cheri cheri lady</title>
     <artist>Modern talking</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/chary_1775939367.jpeg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Cheri_Cheri_Lady_spotdown_org_1775939367.mp3</url>
+    <albumArt>songs/075/art.jpeg</albumArt>
+    <url>songs/075/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="076">
     <title>Animals Radio Edit</title>
     <artist>Martin Garrix</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Screenshot_2026-04-11_223106_1775939506.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/animals_1775939506.mp3</url>
+    <albumArt>songs/076/art.png</albumArt>
+    <url>songs/076/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="077">
     <title>Hongruxx</title>
     <artist>Fate$tchan</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/__________________________2026-04-11_232001_1775939514.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/SpotiDownloader_com_-_Hongruxx_-_fate_tchan_1775939514.mp3</url>
+    <albumArt>songs/077/art.png</albumArt>
+    <url>songs/077/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="078">
     <title>Steel on the Tracks</title>
     <artist>DraydenYT</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/53242394129_45e003529d_b_1775939530.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Steel_on_the_Tracks_1775939530.mp3</url>
+    <albumArt>songs/078/art.jpg</albumArt>
+    <url>songs/078/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="079">
     <title>Vitality</title>
     <artist>NCS</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/vitality-1586952652-fXb56LGN9L_1785887072.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Vitality_1775939582.mp3</url>
+    <albumArt>songs/079/art.jpg</albumArt>
+    <url>songs/079/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="080">
     <title>Limitless</title>
     <artist>NCS</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/limitless-1586949689-lYWFxYQmhF_1785887073.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Limitless_1775939606.mp3</url>
+    <albumArt>songs/080/art.jpg</albumArt>
+    <url>songs/080/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="081">
     <title>Dreamer [NCS Release]</title>
     <artist>Alan Walker</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/artworks-0tchUEttIgURl64M-OcyrCA-t500x500_1785887074.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Alan_Walker_-_Dreamer__NCS_Release__1775939642.mp3</url>
+    <albumArt>songs/081/art.jpg</albumArt>
+    <url>songs/081/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="082">
     <title>Over the Horizon 2013/14</title>
     <artist>Samsung</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/6on496sje5k61_1775939701.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Over_the_horizon_1775939701.mp3</url>
+    <albumArt>songs/082/art.jpg</albumArt>
+    <url>songs/082/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="083">
     <title>Kalimba NinjaTuna</title>
     <artist>Mr Scruff</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Screenshot_2026-04-11_224047_1775940114.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/ninjatuna_1775940114.mp3</url>
+    <albumArt>songs/083/art.png</albumArt>
+    <url>songs/083/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="084">
     <title>Wachtmuziek</title>
     <artist>Joost Klein</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Screenshot_20260411_224009_NewPipe_1775940247.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Wachtmuziek_1775940247.mp3</url>
+    <albumArt>songs/084/art.jpg</albumArt>
+    <url>songs/084/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="085">
     <title>The Sound of Nostalgia</title>
     <artist>Alex-Emmy</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Screenshot_2026-04-11_233639_1775943788.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/The_Sound_of_Nostalgia_1775943788.mp3</url>
+    <albumArt>songs/085/art.png</albumArt>
+    <url>songs/085/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="086">
     <title>Bubble Bath</title>
     <artist>Alex</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/bubblebath_1775943830.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Bubble_Bath_1775943830.mp3</url>
+    <albumArt>songs/086/art.png</albumArt>
+    <url>songs/086/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="087">
     <title>School Life</title>
     <artist>Fate$tchan</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Cover_of_School_Life_by_fate_tchan_1776002729.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/SpotiDownloader_com_-_School_Life_-_fate_tchan_1776002729.mp3</url>
+    <albumArt>songs/087/art.jpg</albumArt>
+    <url>songs/087/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="088">
     <title>Hongruxx [Sped up + Reverb]</title>
     <artist>Fate$chan</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/__________________________2026-04-14_141052_1776165328.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/videoplayback_1776165328.mp3</url>
+    <albumArt>songs/088/art.png</albumArt>
+    <url>songs/088/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="089">
     <title>CATATONIC</title>
     <artist>Fate$tchan</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/__________________________2026-04-14_143541_1776166563.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/videoplayback__1__1776166563.mp3</url>
+    <albumArt>songs/089/art.png</albumArt>
+    <url>songs/089/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="090">
     <title>Rework song</title>
     <artist>Rework bot and a lots of ai</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/file_000000009de871fd97c0fcf7bb9d7215_1776173134.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Rework_song_1776173134.mp3</url>
+    <albumArt>songs/090/art.png</albumArt>
+    <url>songs/090/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
-    <title>ТАМАДА (Remix)</title>
-    <artist>ли цзясин тамада</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/__________________________2026-04-14_215317_1776192853.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/_______________________________-_TAMADA___remix___-_ng___c__320k__1776192853.mp3</url>
+  <song id="091">
+    <title>Ð¢ÐÐœÐÐ”Ð (Remix)</title>
+    <artist>Ð»Ð¸ Ñ†Ð·ÑÑÐ¸Ð½ Ñ‚Ð°Ð¼Ð°Ð´Ð°</artist>
+    <albumArt>songs/091/art.png</albumArt>
+    <url>songs/091/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="092">
     <title>XP To The Future</title>
     <artist>Alex</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/xpFuture_1776177569.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/XP_To_The_Future_1776177569.mp3</url>
+    <albumArt>songs/092/art.png</albumArt>
+    <url>songs/092/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="093">
     <title>Afrodyta</title>
     <artist>Forte</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Screenshot_20260416_154855_Spotify_1776347782.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Afrodyta_spotdown_org_1776347782.mp3</url>
+    <albumArt>songs/093/art.jpg</albumArt>
+    <url>songs/093/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="094">
     <title>Al Cappone</title>
     <artist>Forte</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Screenshot_20260416_154855_Spotify_1776347856.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Al_Cappone_spotdown_org_1776347856.mp3</url>
+    <albumArt>songs/094/art.jpg</albumArt>
+    <url>songs/094/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="095">
     <title>Ameryka - taka gra</title>
     <artist>Forte</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Screenshot_20260416_154855_Spotify_1776347904.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Ameryka_-_taka_gra_spotdown_org_1776347904.mp3</url>
+    <albumArt>songs/095/art.jpg</albumArt>
+    <url>songs/095/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
-    <title>Anioł i stróż</title>
+  <song id="096">
+    <title>AnioÅ‚ i strÃ³Å¼</title>
     <artist>Forte</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Screenshot_20260416_154855_Spotify_1776347965.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Anio___i_str_____spotdown_org_1776347965.mp3</url>
+    <albumArt>songs/096/art.jpg</albumArt>
+    <url>songs/096/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
-    <title>Ciągle szukam drogi</title>
+  <song id="097">
+    <title>CiÄ…gle szukam drogi</title>
     <artist>Forte</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Screenshot_20260416_154855_Spotify_1776347998.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Ci__gle_szukam_drogi_spotdown_org_1776347998.mp3</url>
+    <albumArt>songs/097/art.jpg</albumArt>
+    <url>songs/097/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="098">
     <title>Jamajka, Mallorca</title>
     <artist>Forte</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Screenshot_20260416_154855_Spotify_1776348055.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Jamajka__Mallorca_spotdown_org_1776348055.mp3</url>
+    <albumArt>songs/098/art.jpg</albumArt>
+    <url>songs/098/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="099">
     <title>Jestem twoja</title>
     <artist>Forte</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Screenshot_20260416_154855_Spotify_1776348545.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Jestem_twoja_spotdown_org_1776348545.mp3</url>
+    <albumArt>songs/099/art.jpg</albumArt>
+    <url>songs/099/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="100">
     <title>Monte Carlo i ty - Remake</title>
     <artist>Forte</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Screenshot_20260416_154855_Spotify_1776348607.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Monte_Carlo_i_ty_-_Remake_spotdown_org_1776348607.mp3</url>
+    <albumArt>songs/100/art.jpg</albumArt>
+    <url>songs/100/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="101">
     <title>Na topie jestem</title>
     <artist>Forte</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Screenshot_20260416_154855_Spotify_1776348645.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Na_topie_jestem_spotdown_org_1776348645.mp3</url>
+    <albumArt>songs/101/art.jpg</albumArt>
+    <url>songs/101/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="102">
     <title>Paradise</title>
     <artist>Forte</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Screenshot_20260416_154855_Spotify_1776348776.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Paradise_spotdown_org_1776348776.mp3</url>
+    <albumArt>songs/102/art.jpg</albumArt>
+    <url>songs/102/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
-    <title>Słoneczne party</title>
+  <song id="103">
+    <title>SÅ‚oneczne party</title>
     <artist>Forte</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Screenshot_20260416_154855_Spotify_1776348864.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/S__oneczne_party_spotdown_org_1776348864.mp3</url>
+    <albumArt>songs/103/art.jpg</albumArt>
+    <url>songs/103/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="104">
     <title>Ognista kula</title>
     <artist>Forte</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Screenshot_20260416_154855_Spotify_1776348731.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Ognista_kula_spotdown_org_1776348731.mp3</url>
+    <albumArt>songs/104/art.jpg</albumArt>
+    <url>songs/104/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="105">
     <title>Podaruj mi siebie</title>
     <artist>Forte</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Screenshot_20260416_154855_Spotify_1776348810.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Podaruj_mi_siebie_spotdown_org_1776348810.mp3</url>
+    <albumArt>songs/105/art.jpg</albumArt>
+    <url>songs/105/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="106">
     <title>Tic, Tac, Toy</title>
     <artist>Forte</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Screenshot_20260416_154855_Spotify_1776348898.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Tic__Tac__Toy_spotdown_org_1776348898.mp3</url>
+    <albumArt>songs/106/art.jpg</albumArt>
+    <url>songs/106/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="107">
     <title>Virtual Insanity</title>
     <artist>Jamiroquai</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/albumcover1_1776437183.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Jamiroquai_-_Virtual_Insanity_-_Remastered_2006__SPOTISAVER__1776437183.mp3</url>
+    <albumArt>songs/107/art.png</albumArt>
+    <url>songs/107/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="108">
     <title>Over the Horizon 2015</title>
     <artist>Samsung</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Over_the_Horizon_2015_cover_1776467779.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Over_the_Horizon_2015_1776467779.mp3</url>
+    <albumArt>songs/108/art.png</albumArt>
+    <url>songs/108/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
-    <title>В краю магнолий</title>
-    <artist>Ариэль</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Screenshot_20260418_171626_Samsung_Music_1776525520.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/_____________________________1776525520.mp3</url>
+  <song id="109">
+    <title>Ð’ ÐºÑ€Ð°ÑŽ Ð¼Ð°Ð³Ð½Ð¾Ð»Ð¸Ð¹</title>
+    <artist>ÐÑ€Ð¸ÑÐ»ÑŒ</artist>
+    <albumArt>songs/109/art.jpg</albumArt>
+    <url>songs/109/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="110">
     <title>Moves like jagger</title>
     <artist>Maroon 5, Christina Aguilera</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/albumcover2_1776476872.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Moves_Like_Jagger_-_Studio_Recording_From_The_Voice_Performance_SpotiDost_-_Maroon_5__Christina_Aguilera_1776476872.mp3</url>
+    <albumArt>songs/110/art.png</albumArt>
+    <url>songs/110/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
-    <title>Помню, помню</title>
-    <artist>Ансамбль Весёлые ребята</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Screenshot_20260418_203316_Spotify_1776537550.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/SpotiDownloader_com_-________________________-______________________________________________1776537550.mp3</url>
+  <song id="111">
+    <title>ÐŸÐ¾Ð¼Ð½ÑŽ, Ð¿Ð¾Ð¼Ð½ÑŽ</title>
+    <artist>ÐÐ½ÑÐ°Ð¼Ð±Ð»ÑŒ Ð’ÐµÑÑ‘Ð»Ñ‹Ðµ Ñ€ÐµÐ±ÑÑ‚Ð°</artist>
+    <albumArt>songs/111/art.jpg</albumArt>
+    <url>songs/111/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="112">
     <title>XPToTheFuture(TechnoRemix)</title>
     <artist>Alex</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/XPRemix_1776596548.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/XPToTheFuture_TechnoRemix__1776596548.mp3</url>
+    <albumArt>songs/112/art.png</albumArt>
+    <url>songs/112/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="113">
     <title>Closer</title>
     <artist>The Chairsmokers</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/artworks-000179073287-3ur3or-t1080x1080_1777348998.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/The_Chainsmokers_-_Closer__Official_Video__ft__Halsey_-_ChainsmokersVEVO_1777348998.mp3</url>
+    <albumArt>songs/113/art.jpg</albumArt>
+    <url>songs/113/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="114">
     <title>Let Me Love You</title>
     <artist>Justin Bieber</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/DJSnakeLetMeLoveYou_1777348808.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/DJ_Snake_-_Let_Me_Love_You_ft__Justin_Bieber_-_DJSnakeVEVO_1777348808.mp3</url>
+    <albumArt>songs/114/art.jpg</albumArt>
+    <url>songs/114/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="115">
     <title>On &amp; On</title>
     <artist>Cartoon</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/2431131731009361_1777350252.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Cartoon_-_On_26_On__feat__Daniel_Levi__5BNCS_Release5D_mp4_-_nocopyright_sounds_1777350252.mp3</url>
+    <albumArt>songs/115/art.jpg</albumArt>
+    <url>songs/115/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="116">
     <title>Faded</title>
     <artist>Alan Walker</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/0x1900-000000-80-0-0_1777350385.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Alan_Walker_-_Faded__Lyrics__-_7clouds_1777350385.mp3</url>
+    <albumArt>songs/116/art.jpg</albumArt>
+    <url>songs/116/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
-    <title>I’m trying</title>
+  <song id="117">
+    <title>Iâ€™m trying</title>
     <artist>Alex-Emmy</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/imtryng_1777671206.jpeg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/im_trying_1777671206.mp3</url>
+    <albumArt>songs/117/art.jpeg</albumArt>
+    <url>songs/117/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="118">
     <title>Over the Horizon 2017</title>
     <artist>Samsung</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/artworks-dvh2XEtumg8Nihco-yQrefQ-t500x500_1777678201.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Over_the_Horizon__2017__1777678201.mp3</url>
+    <albumArt>songs/118/art.jpg</albumArt>
+    <url>songs/118/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="119">
     <title>End of YouTube Song - COPPA</title>
     <artist>SAMTIME</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/channels4_profile_1777678861.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/End_of_YouTube_Song_-_COPPA_1777678861.mp3</url>
+    <albumArt>songs/119/art.jpg</albumArt>
+    <url>songs/119/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
-    <title>“Update Windows” - PARODY SONG</title>
+  <song id="120">
+    <title>â€œUpdate Windowsâ€ - PARODY SONG</title>
     <artist>SAMTIME</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/channels4_profile_1777679267.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/___Update_Windows____-_DESPACITO_2_PARODY_SONG_1777679267.mp3</url>
+    <albumArt>songs/120/art.jpg</albumArt>
+    <url>songs/120/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
-    <title>“Cortana Ooh-Na-Na!” - HAVANA PARODY SONG</title>
+  <song id="121">
+    <title>â€œCortana Ooh-Na-Na!â€ - HAVANA PARODY SONG</title>
     <artist>SAMTIME</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/channels4_profile_1777679294.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/___Cortana_Ooh-Na-Na_____-_HAVANA_PARODY_SONG_1777679294.mp3</url>
+    <albumArt>songs/121/art.jpg</albumArt>
+    <url>songs/121/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="122">
     <title>Over the Horizon 2016</title>
     <artist>Samsung</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/I9a44wGbJYvaCxiGry7NXek-XtCXI8epevQtStzuRgoaKyEJiiHmGWGytKZ-Z21jEITxT-qaD3NyB2ghRv-a7MRGpr4mg0yAAyyf_1777765121.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Over_the_Horizon__2016__1777765121.mp3</url>
+    <albumArt>songs/122/art.png</albumArt>
+    <url>songs/122/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="123">
     <title>Gnarly</title>
     <artist>KATSEYE</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Gnarly_Cover-Art-compressed-1024x1024_1777907087.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/KATSEYE_-_Gnarly__clean_version___lyrics__1777907087.mp3</url>
+    <albumArt>songs/123/art.jpg</albumArt>
+    <url>songs/123/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="124">
     <title>vampire</title>
     <artist>Olivia Rodrigo</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/ab67616d0000b273e85259a1cae29a8d91f2093d_1777906547.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Olivia_Rodrigo_-_vampire_1777906547.mp3</url>
+    <albumArt>songs/124/art.jpg</albumArt>
+    <url>songs/124/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="125">
     <title>Blank Space</title>
     <artist>Taylor Swift</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/1900x1900-000000-80-0-0_1777906698.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Taylor_Swift_____Blank_Space__Lyrics__1777906698.mp3</url>
+    <albumArt>songs/125/art.jpg</albumArt>
+    <url>songs/125/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="126">
     <title>The 30th</title>
     <artist>Billie Eilish</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/artworks-jNMnXvKWWjY5-0-t500x500_1777906896.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Billie_Eilish_-_The_30th__Lyrics__1777906896.mp3</url>
+    <albumArt>songs/126/art.jpg</albumArt>
+    <url>songs/126/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="127">
     <title>Gabriela</title>
     <artist>KATSEYE</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/1900x1900-000000-80-0-0__1__1777907726.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/KATSEYE_-_Gabriela__Lyrics__1777907726.mp3</url>
+    <albumArt>songs/127/art.jpg</albumArt>
+    <url>songs/127/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="128">
     <title>News Machines</title>
     <artist>Home</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/thumb1_1778731386.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Home_-_New_Machines__SPOTISAVER__1778731386.mp3</url>
+    <albumArt>songs/128/art.jpg</albumArt>
+    <url>songs/128/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="129">
     <title>Corner Shop Criminal</title>
     <artist>SouthCoastRailfan</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Screenshot_2026-05-13_095214_1778925369.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Corner_Shop_Criminal_1778925369.mp3</url>
+    <albumArt>songs/129/art.png</albumArt>
+    <url>songs/129/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="130">
     <title>Over the Horizon 2020</title>
     <artist>Samsung</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Over_the_Horizon__2020__cover_1778967309.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Over_the_Horizon__2020__1778967309.mp3</url>
+    <albumArt>songs/130/art.jpg</albumArt>
+    <url>songs/130/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="131">
     <title>Train Sim World 4 - Main Theme</title>
     <artist>Benjamin Symons &amp; Dovetail Games</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/trainsim4-1692799179608_1778967490.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Train_Sim_World_4_-_Main_Theme__Music_Video__1778967490.mp3</url>
+    <albumArt>songs/131/art.jpg</albumArt>
+    <url>songs/131/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="132">
     <title>Carefree</title>
     <artist>Kevin Macleod</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/unnamed_1779028654.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Carefree_1779028654.mp3</url>
+    <albumArt>songs/132/art.jpg</albumArt>
+    <url>songs/132/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="133">
     <title>News theme from 2014-now</title>
     <artist>Telefuturo</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Logo_telefuturo_1780583021.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/draymusic_1780583021.mp3</url>
+    <albumArt>songs/133/art.jpg</albumArt>
+    <url>songs/133/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="134">
     <title>Enchanted</title>
     <artist>Chloe X Halle</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/images_1783167748.jpeg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Chloe_x_Halle_-_Enchanted__Official_Song_from_Vinyl__1783167748.mp3</url>
+    <albumArt>songs/134/art.jpeg</albumArt>
+    <url>songs/134/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="135">
     <title>FALL FROM THE SKY PT. 2 (NTECORE)</title>
     <artist>ROMANCEPLANET</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/1000023133_1783204630.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/RomancePlanet_-_FALL_FROM_THE_SKY_PT_2_NTECORE_80037704_1783204630.mp3</url>
+    <albumArt>songs/135/art.jpg</albumArt>
+    <url>songs/135/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
-    <title>Меня 3</title>
+  <song id="136">
+    <title>ÐœÐµÐ½Ñ 3</title>
     <artist>Wicsur</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/pic__1__1783286745.jpeg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Wicsur_-_Menya_tri_79752103_1783286745.mp3</url>
+    <albumArt>songs/136/art.jpeg</albumArt>
+    <url>songs/136/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
-    <title>Кольцами Дым</title>
+  <song id="137">
+    <title>ÐšÐ¾Ð»ÑŒÑ†Ð°Ð¼Ð¸ Ð”Ñ‹Ð¼</title>
     <artist>Wicsur</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/pic__3__1783286825.jpeg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Wicsur_-_Kolcami_dym_79494806_1783286825.mp3</url>
+    <albumArt>songs/137/art.jpeg</albumArt>
+    <url>songs/137/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="138">
     <title>PAFOC</title>
     <artist>Wicsur</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/m1000x1000__1__1783286846.jpeg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Wicsur_-_PAFOS_79623582_1783286846.mp3</url>
+    <albumArt>songs/138/art.jpeg</albumArt>
+    <url>songs/138/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="139">
     <title>DOH!</title>
     <artist>Homer Simpson</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/8a35d6e7119722227ac3d0dadeceef86_1783346384.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/ytmp3free_cc_homer-drops-his-donut-doh-song-youtubemp3free_org_1783346384.mp3</url>
+    <albumArt>songs/139/art.jpg</albumArt>
+    <url>songs/139/audio.mp3</url>
     <publisher>draydenyt</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="140">
     <title>BANG BANG BANG! (lilyappa/minus b remix)</title>
     <artist>lilyappa</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/m1000x1000__2__1783286901.jpeg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Lil_Yappa_-_Bang_Bang_Bang_lil_yappaminus_b_remix_81437483_1783286901.mp3</url>
+    <albumArt>songs/140/art.jpeg</albumArt>
+    <url>songs/140/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
-    <title>ЯМТК</title>
+  <song id="141">
+    <title>Ð¯ÐœÐ¢Ðš</title>
     <artist>Wicsur</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/unnamed_1783286792.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Wicsur_-_YAMTK_79835911_1783286792.mp3</url>
+    <albumArt>songs/141/art.jpg</albumArt>
+    <url>songs/141/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="142">
     <title>Back In Black</title>
-    <artist>AC／DC</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/AC_DC_-_Back_In_Black.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/AC%EF%BC%8FDC%20-%20Back%20In%20Black.mp3</url>
+    <artist>ACï¼DC</artist>
+    <albumArt>songs/142/art.jpg</albumArt>
+    <url>songs/142/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="143">
     <title>Highway to Hell</title>
-    <artist>AC／DC</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/AC_DC_-_Highway_to_Hell.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/AC%EF%BC%8FDC%20-%20Highway%20to%20Hell.mp3</url>
+    <artist>ACï¼DC</artist>
+    <albumArt>songs/143/art.jpg</albumArt>
+    <url>songs/143/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="144">
     <title>Let There Be Rock</title>
-    <artist>AC／DC</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/AC_DC_-_Let_There_Be_Rock.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/AC%EF%BC%8FDC%20-%20Let%20There%20Be%20Rock.mp3</url>
+    <artist>ACï¼DC</artist>
+    <albumArt>songs/144/art.jpg</albumArt>
+    <url>songs/144/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="145">
     <title>Thunderstruck</title>
-    <artist>AC／DC</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/AC_DC_-_Thunderstruck.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/AC%EF%BC%8FDC%20-%20Thunderstruck.mp3</url>
+    <artist>ACï¼DC</artist>
+    <albumArt>songs/145/art.jpg</albumArt>
+    <url>songs/145/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="146">
     <title>Skyfall</title>
     <artist>Adele</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Adele_-_Skyfall.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Adele%20-%20Skyfall.mp3</url>
+    <albumArt>songs/146/art.jpg</albumArt>
+    <url>songs/146/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="147">
     <title>I Don't Want to Miss a Thing</title>
     <artist>Aerosmith</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Aerosmith_-_I_Don_t_Want_to_Miss_a_Thing.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Aerosmith%20-%20I%20Don't%20Want%20to%20Miss%20a%20Thing.mp3</url>
+    <albumArt>songs/147/art.jpg</albumArt>
+    <url>songs/147/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="148">
     <title>Feed My Frankenstein</title>
     <artist>Alice Cooper</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Alice_Cooper_-_Feed_My_Frankenstein.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Alice%20Cooper%20-%20Feed%20My%20Frankenstein.mp3</url>
+    <albumArt>songs/148/art.jpg</albumArt>
+    <url>songs/148/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="149">
     <title>Poison</title>
     <artist>Alice Cooper</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Alice_Cooper_-_Poison.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Alice%20Cooper%20-%20Poison.mp3</url>
+    <albumArt>songs/149/art.jpg</albumArt>
+    <url>songs/149/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="150">
     <title>War Pigs</title>
     <artist>Black Sabbath</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Black_Sabbath_-_War_Pigs.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Black%20Sabbath%20-%20War%20Pigs.mp3</url>
+    <albumArt>songs/150/art.jpg</albumArt>
+    <url>songs/150/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="151">
     <title>Bad Medicine</title>
     <artist>Bon Jovi</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Bon_Jovi_-_Bad_Medicine.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Bon%20Jovi%20-%20Bad%20Medicine.mp3</url>
+    <albumArt>songs/151/art.jpg</albumArt>
+    <url>songs/151/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="152">
     <title>Livin' On A Prayer</title>
     <artist>Bon Jovi</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Bon_Jovi_-_Livin_On_A_Prayer.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Bon%20Jovi%20-%20Livin'%20On%20A%20Prayer.mp3</url>
+    <albumArt>songs/152/art.jpg</albumArt>
+    <url>songs/152/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="153">
     <title>You Give Love A Bad Name</title>
     <artist>Bon Jovi</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Bon_Jovi_-_You_Give_Love_A_Bad_Name.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Bon%20Jovi%20-%20You%20Give%20Love%20A%20Bad%20Name.mp3</url>
+    <albumArt>songs/153/art.jpg</albumArt>
+    <url>songs/153/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="154">
     <title>The Final Countdown</title>
     <artist>Europe</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Europe_-_The_Final_Countdown.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Europe%20-%20The%20Final%20Countdown.mp3</url>
+    <albumArt>songs/154/art.jpg</albumArt>
+    <url>songs/154/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="155">
     <title>Bring Me To Life</title>
     <artist>Evanescence</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Evanescence_-_Bring_Me_To_Life.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Evanescence%20-%20Bring%20Me%20To%20Life.mp3</url>
+    <albumArt>songs/155/art.jpg</albumArt>
+    <url>songs/155/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="156">
     <title>I Want To Know What Love Is</title>
     <artist>Foreigner</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Foreigner_-_I_Want_To_Know_What_Love_Is.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Foreigner%20-%20I%20Want%20To%20Know%20What%20Love%20Is.mp3</url>
+    <albumArt>songs/156/art.jpg</albumArt>
+    <url>songs/156/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="157">
     <title>Sweet Child O' Mine</title>
     <artist>Guns N' Roses</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Guns_N_Roses_-_Sweet_Child_O_Mine.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Guns%20N'%20Roses%20-%20Sweet%20Child%20O'%20Mine.mp3</url>
+    <albumArt>songs/157/art.jpg</albumArt>
+    <url>songs/157/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="158">
     <title>Welcome To The Jungle</title>
     <artist>Guns N' Roses</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Guns_N_Roses_-_Welcome_To_The_Jungle.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Guns%20N'%20Roses%20-%20Welcome%20To%20The%20Jungle.mp3</url>
+    <albumArt>songs/158/art.jpg</albumArt>
+    <url>songs/158/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="159">
     <title>Alone</title>
     <artist>Heart</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Heart_-_Alone.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Heart%20-%20Alone.mp3</url>
+    <albumArt>songs/159/art.jpg</albumArt>
+    <url>songs/159/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="160">
     <title>Breaking The Law</title>
     <artist>Judas Priest</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Judas_Priest_-_Breaking_The_Law.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Judas%20Priest%20-%20Breaking%20The%20Law.mp3</url>
+    <albumArt>songs/160/art.jpg</albumArt>
+    <url>songs/160/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="161">
     <title>Sweet Home Alabama</title>
     <artist>Lynyrd Skynyrd</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Lynyrd_Skynyrd_-_Sweet_Home_Alabama.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Lynyrd%20Skynyrd%20-%20Sweet%20Home%20Alabama.mp3</url>
+    <albumArt>songs/161/art.jpg</albumArt>
+    <url>songs/161/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="162">
     <title>Enter Sandman</title>
     <artist>Metallica</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Metallica_-_Enter_Sandman.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Metallica%20-%20Enter%20Sandman.mp3</url>
+    <albumArt>songs/162/art.jpg</albumArt>
+    <url>songs/162/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="163">
     <title>Smells Like Teen Spirit</title>
     <artist>Nirvana</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Nirvana_-_Smells_Like_Teen_Spirit.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Nirvana%20-%20Smells%20Like%20Teen%20Spirit.mp3</url>
+    <albumArt>songs/163/art.jpg</albumArt>
+    <url>songs/163/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="164">
     <title>Wonderwall</title>
     <artist>Oasis</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Oasis_-_Wonderwall.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Oasis%20-%20Wonderwall.mp3</url>
+    <albumArt>songs/164/art.jpg</albumArt>
+    <url>songs/164/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="165">
     <title>Crazy Train</title>
     <artist>Ozzy Osbourne</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Ozzy_Osbourne_-_Crazy_Train.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Ozzy%20Osbourne%20-%20Crazy%20Train.mp3</url>
+    <albumArt>songs/165/art.jpg</albumArt>
+    <url>songs/165/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="166">
     <title>Bohemian Rhapsody</title>
     <artist>Queen</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/-_Queen_Bohemian_Rhapsody.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Queen%20%E2%80%93%20Bohemian%20Rhapsody.mp3</url>
+    <albumArt>songs/166/art.jpg</albumArt>
+    <url>songs/166/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="167">
     <title>I Want It All</title>
     <artist>Queen</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Queen_-_I_Want_It_All.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Queen%20-%20I%20Want%20It%20All.mp3</url>
+    <albumArt>songs/167/art.jpg</albumArt>
+    <url>songs/167/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="168">
     <title>I Want to Break Free</title>
     <artist>Queen</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Queen_-_I_Want_to_Break_Free.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Queen%20-%20I%20Want%20to%20Break%20Free.mp3</url>
+    <albumArt>songs/168/art.jpg</albumArt>
+    <url>songs/168/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="169">
     <title>Radio Ga Ga</title>
     <artist>Queen</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Queen_-_Radio_Ga_Ga.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Queen%20-%20Radio%20Ga%20Ga.mp3</url>
+    <albumArt>songs/169/art.jpg</albumArt>
+    <url>songs/169/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="170">
     <title>The Show Must Go On</title>
     <artist>Queen</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Queen_-_The_Show_Must_Go_On.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Queen%20-%20The%20Show%20Must%20Go%20On.mp3</url>
+    <albumArt>songs/170/art.jpg</albumArt>
+    <url>songs/170/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="171">
     <title>We Are The Champions</title>
     <artist>Queen</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Queen_-_We_Are_The_Champions.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Queen%20-%20We%20Are%20The%20Champions.mp3</url>
+    <albumArt>songs/171/art.jpg</albumArt>
+    <url>songs/171/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="172">
     <title>We Will Rock You</title>
     <artist>Queen</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Queen_-_We_Will_Rock_You.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Queen%20-%20We%20Will%20Rock%20You.mp3</url>
+    <albumArt>songs/172/art.jpg</albumArt>
+    <url>songs/172/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="173">
     <title>Blitzkrieg Bop</title>
     <artist>Ramones</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Ramones_-_Blitzkrieg_Bop.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Ramones%20-%20Blitzkrieg%20Bop.mp3</url>
+    <albumArt>songs/173/art.jpg</albumArt>
+    <url>songs/173/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="174">
     <title>Can't Stop</title>
     <artist>Red Hot Chili Peppers</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Red_Hot_Chili_Peppers_-_Can_t_Stop.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Red%20Hot%20Chili%20Peppers%20-%20Can't%20Stop.mp3</url>
+    <albumArt>songs/174/art.jpg</albumArt>
+    <url>songs/174/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="175">
     <title>Under The Bridge</title>
     <artist>Red Hot Chili Peppers</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Red_Hot_Chili_Peppers_-_Under_The_Bridge.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Red%20Hot%20Chili%20Peppers%20-%20Under%20The%20Bridge.mp3</url>
+    <albumArt>songs/175/art.jpg</albumArt>
+    <url>songs/175/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="176">
     <title>Children</title>
     <artist>Robert Miles</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Robert_Miles_-_Children.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Robert%20Miles%20-%20Children.mp3</url>
+    <albumArt>songs/176/art.jpg</albumArt>
+    <url>songs/176/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>false</copyrighted>
   </song>
-  <song>
+  <song id="177">
     <title>Kiss From A Rose</title>
     <artist>Seal</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Seal_-_Kiss_From_A_Rose.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Seal%20-%20Kiss%20From%20A%20Rose.mp3</url>
+    <albumArt>songs/177/art.jpg</albumArt>
+    <url>songs/177/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="178">
     <title>Born To Be Wild</title>
     <artist>Steppenwolf</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Steppenwolf_-_Born_To_Be_Wild.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Steppenwolf%20-%20Born%20To%20Be%20Wild.mp3</url>
+    <albumArt>songs/178/art.jpg</albumArt>
+    <url>songs/178/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="179">
     <title>Eye Of The Tiger</title>
     <artist>Survivor</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Survivor_-_Eye_Of_The_Tiger.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Survivor%20-%20Eye%20Of%20The%20Tiger.mp3</url>
+    <albumArt>songs/179/art.jpg</albumArt>
+    <url>songs/179/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="180">
     <title>Shout</title>
     <artist>Tears For Fears</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Tears_For_Fears_-_Shout.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Tears%20For%20Fears%20-%20Shout.mp3</url>
+    <albumArt>songs/180/art.jpg</albumArt>
+    <url>songs/180/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="181">
     <title>Every Breath You Take</title>
     <artist>The Police</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/The_Police_-_Every_Breath_You_Take.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/The%20Police%20-%20Every%20Breath%20You%20Take.mp3</url>
+    <albumArt>songs/181/art.jpg</albumArt>
+    <url>songs/181/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="182">
     <title>Boys Are Back In Town</title>
     <artist>Thin Lizzy</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Thin_Lizzy_-_Boys_Are_Back_In_Town.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Thin%20Lizzy%20-%20Boys%20Are%20Back%20In%20Town.mp3</url>
+    <albumArt>songs/182/art.jpg</albumArt>
+    <url>songs/182/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="183">
     <title>Jump</title>
     <artist>Van Halen</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Van_Halen_-_Jump.jpg</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/Van%20Halen%20-%20Jump.mp3</url>
+    <albumArt>songs/183/art.jpg</albumArt>
+    <url>songs/183/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
-  <song>
+  <song id="184">
     <title>golden hour</title>
     <artist>JVKE</artist>
-    <albumArt>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/ab67616d0000b273134d5ec418af466391502905_1785882124.png</albumArt>
-    <url>https://raw.githubusercontent.com/draydenthemiiyt-maker/draymusic.github.io/main/JVKE_-_golden_hour__Lyrics__-_Dan_Music_1785882124.mp3</url>
+    <albumArt>songs/184/art.png</albumArt>
+    <url>songs/184/audio.mp3</url>
     <publisher>Unknown</publisher>
     <copyrighted>true</copyrighted>
   </song>
