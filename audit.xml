@@ -1245,4 +1245,19 @@
     <user>Google: Damian Torres (d8a94d35)</user>
     <action>Submitted song: NOKIA by Drake</action>
   </entry>
+  <entry>
+    <timestamp>2026-12-11 09:59:35</timestamp>
+    <user>the.real.reop3n</user>
+    <action>Logged in via Discord</action>
+  </entry>
+  <entry>
+    <timestamp>2026-12-13 21:40:29</timestamp>
+    <user>draydenyt</user>
+    <action>Logged in via Discord</action>
+  </entry>
+  <entry>
+    <timestamp>2026-12-13 21:42:58</timestamp>
+    <user>draydenyt</user>
+    <action>Saved dashboard changes / updated song queue</action>
+  </entry>
 </audit>
