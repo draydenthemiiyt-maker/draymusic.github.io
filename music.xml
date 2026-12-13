@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <song id="001">
     <title>The Potters Bar Rail Crash (UK 2002)</title>
@@ -6,7 +6,7 @@
     <albumArt>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/001/art.jpg</albumArt>
     <url>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/001/audio.mp3</url>
     <publisher>draydenyt</publisher>
-    <copyrighted>true</copyrighted>
+    <copyrighted>false</copyrighted>
   </song>
   <song id="002">
     <title>Tenebre Rosso Sangue</title>
@@ -38,7 +38,7 @@
     <albumArt>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/005/art.jpg</albumArt>
     <url>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/005/audio.mp3</url>
     <publisher>draydenyt</publisher>
-    <copyrighted>true</copyrighted>
+    <copyrighted>false</copyrighted>
   </song>
   <song id="006">
     <title>Pale Shelter</title>
@@ -78,7 +78,7 @@
     <albumArt>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/010/art.jpeg</albumArt>
     <url>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/010/audio.mp3</url>
     <publisher>draydenyt</publisher>
-    <copyrighted>true</copyrighted>
+    <copyrighted>false</copyrighted>
   </song>
   <song id="011">
     <title>Nanny Cafline's Groove (Remix)</title>
@@ -86,7 +86,7 @@
     <albumArt>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/011/art.jpeg</albumArt>
     <url>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/011/audio.mp3</url>
     <publisher>draydenyt</publisher>
-    <copyrighted>true</copyrighted>
+    <copyrighted>false</copyrighted>
   </song>
   <song id="012">
     <title>Shap Rail Incident UK</title>
@@ -94,7 +94,7 @@
     <albumArt>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/012/art.jpeg</albumArt>
     <url>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/012/audio.mp3</url>
     <publisher>draydenyt</publisher>
-    <copyrighted>true</copyrighted>
+    <copyrighted>false</copyrighted>
   </song>
   <song id="013">
     <title>Exploring the UK until its ugly ðŸ¤® - SouthCoastRailfan Soundtrack</title>
@@ -102,7 +102,7 @@
     <albumArt>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/013/art.jpeg</albumArt>
     <url>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/013/audio.mp3</url>
     <publisher>draydenyt</publisher>
-    <copyrighted>true</copyrighted>
+    <copyrighted>false</copyrighted>
   </song>
   <song id="014">
     <title>Dash 2017 (V1)</title>
@@ -134,7 +134,7 @@
     <albumArt>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/017/art.png</albumArt>
     <url>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/017/audio.mp3</url>
     <publisher>draydenyt</publisher>
-    <copyrighted>true</copyrighted>
+    <copyrighted>false</copyrighted>
   </song>
   <song id="018">
     <title>I'm not a Cow</title>
@@ -142,7 +142,7 @@
     <albumArt>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/018/art.png</albumArt>
     <url>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/018/audio.mp3</url>
     <publisher>draydenyt</publisher>
-    <copyrighted>true</copyrighted>
+    <copyrighted>false</copyrighted>
   </song>
   <song id="019">
     <title>I'm a bastard</title>
@@ -302,7 +302,7 @@
     <albumArt>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/038/art.png</albumArt>
     <url>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/038/audio.mp3</url>
     <publisher>draydenyt</publisher>
-    <copyrighted>true</copyrighted>
+    <copyrighted>false</copyrighted>
   </song>
   <song id="039">
     <title>In the End</title>
@@ -318,7 +318,7 @@
     <albumArt>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/040/art.jpeg</albumArt>
     <url>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/040/audio.mp3</url>
     <publisher>draydenyt</publisher>
-    <copyrighted>true</copyrighted>
+    <copyrighted>false</copyrighted>
   </song>
   <song id="041">
     <title>Azuma on the East Coast Line</title>
@@ -326,7 +326,7 @@
     <albumArt>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/041/art.jpg</albumArt>
     <url>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/041/audio.mp3</url>
     <publisher>draydenyt</publisher>
-    <copyrighted>true</copyrighted>
+    <copyrighted>false</copyrighted>
   </song>
   <song id="042">
     <title>The Leaking Flame</title>
@@ -334,7 +334,7 @@
     <albumArt>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/042/art.jpeg</albumArt>
     <url>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/042/audio.mp3</url>
     <publisher>draydenyt</publisher>
-    <copyrighted>true</copyrighted>
+    <copyrighted>false</copyrighted>
   </song>
   <song id="043">
     <title>Van of Fumes</title>
@@ -342,7 +342,7 @@
     <albumArt>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/043/art.jpeg</albumArt>
     <url>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/043/audio.mp3</url>
     <publisher>draydenyt</publisher>
-    <copyrighted>true</copyrighted>
+    <copyrighted>false</copyrighted>
   </song>
   <song id="044">
     <title>Nanny Cafline's Groove</title>
@@ -350,7 +350,7 @@
     <albumArt>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/044/art.jpeg</albumArt>
     <url>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/044/audio.mp3</url>
     <publisher>draydenyt</publisher>
-    <copyrighted>true</copyrighted>
+    <copyrighted>false</copyrighted>
   </song>
   <song id="045">
     <title>Aftermath</title>
@@ -358,7 +358,7 @@
     <albumArt>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/045/art.jpg</albumArt>
     <url>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/045/audio.mp3</url>
     <publisher>draydenyt</publisher>
-    <copyrighted>true</copyrighted>
+    <copyrighted>false</copyrighted>
   </song>
   <song id="046">
     <title>Welcome to your life</title>
@@ -390,7 +390,7 @@
     <albumArt>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/049/art.jpeg</albumArt>
     <url>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/049/audio.mp3</url>
     <publisher>draydenyt</publisher>
-    <copyrighted>true</copyrighted>
+    <copyrighted>false</copyrighted>
   </song>
   <song id="050">
     <title>Trains Ai - Theme Song</title>
@@ -398,7 +398,7 @@
     <albumArt>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/050/art.jpg</albumArt>
     <url>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/050/audio.mp3</url>
     <publisher>draydenyt</publisher>
-    <copyrighted>true</copyrighted>
+    <copyrighted>false</copyrighted>
   </song>
   <song id="051">
     <title>Oreo - The 8Store</title>
@@ -406,7 +406,7 @@
     <albumArt>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/051/art.jpg</albumArt>
     <url>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/051/audio.mp3</url>
     <publisher>draydenyt</publisher>
-    <copyrighted>true</copyrighted>
+    <copyrighted>false</copyrighted>
   </song>
   <song id="052">
     <title>Midnite â€œBuilt differentâ€</title>
@@ -422,7 +422,7 @@
     <albumArt>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/053/art.png</albumArt>
     <url>https://draydenthemiiyt-maker.github.io/draymusic.github.io/songs/053/audio.mp3</url>
     <publisher>draydenyt</publisher>
-    <copyrighted>true</copyrighted>
+    <copyrighted>false</copyrighted>
   </song>
   <song id="054">
     <title>Yorkshire Railfan - THE MUSICAL (Radio Edit)</title>
