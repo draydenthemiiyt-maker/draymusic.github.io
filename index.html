@@ -1,2 +1,82 @@
-<!DOCTYPE html>
-<script>location.href = /Mobi|Android/i.test(navigator.userAgent) ? 'newWebdesktopExperience/main.html' : 'newWebdesktopExperience/main.html';</script>
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>We have moved!</title>
+    <style>
+        :root {
+            color-scheme: dark;
+            font-family: "Segoe UI", system-ui, sans-serif;
+            background: #121212;
+            color: #f2edf7;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            min-height: 100svh;
+            margin: 0;
+            display: grid;
+            place-items: center;
+            padding: 24px;
+            background: radial-gradient(ellipse at top, #292035 0%, #121212 65%);
+        }
+
+        main {
+            width: min(100%, 520px);
+            padding: clamp(32px, 8vw, 56px);
+            text-align: center;
+            background: #1e1e1e;
+            border: 1px solid #38323f;
+            border-radius: 20px;
+            box-shadow: 0 24px 70px #0008;
+        }
+
+        h1 {
+            margin: 0 0 14px;
+            font-size: clamp(2rem, 7vw, 3rem);
+            letter-spacing: -0.04em;
+        }
+
+        p {
+            margin: 0 0 28px;
+            color: #bdb5c7;
+            line-height: 1.6;
+        }
+
+        a {
+            display: inline-block;
+            max-width: 100%;
+            padding: 13px 20px;
+            overflow-wrap: anywhere;
+            color: #17121d;
+            font-weight: 700;
+            text-decoration: none;
+            background: #bb86fc;
+            border-radius: 10px;
+            transition: background-color 150ms ease, transform 150ms ease;
+        }
+
+        a:hover {
+            background: #c99cff;
+            transform: translateY(-2px);
+        }
+
+        a:focus-visible {
+            outline: 3px solid #03dac6;
+            outline-offset: 4px;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>We have moved!</h1>
+        <p>DrayMusic has a new home. Visit us at the link below.</p>
+        <a href="https://draydenyt.dankassassin368.com/draymusic">Go to DrayMusic</a>
+    </main>
+</body>
+</html>
